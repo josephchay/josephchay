@@ -14,7 +14,7 @@
 
 <div align="center">
     <a href="https://github.com/josephchay/resume-editor/blob/2026/resume.pdf" download>
-        <img src="assets/marketing.png" alt="RESUME" style="border-radius: 10px;">
+        <img src="assets/marketing.png" alt="RESUME">
     </a>
 </div>
 
