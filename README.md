@@ -1,14 +1,22 @@
-<div align="center">
+<div align="center" style="border-radius: 10px; overflow: hidden;">
   <img src="https://github.com/josephchay/josephchay/assets/136827046/0f2b5989-fd0d-4991-a8f5-57d2f24e31f9" alt="JOSEPH">
 </div>
 
-<!-- <h1 align="center">Hey 👋, Who am I?</h1>
+<h1 align="center">Hey 👋, Who am I?</h1>
 <div>
 - 🔭 Full-stack developer designing and building scalable, high-performance web and mobile applications with proficiency in both frontend and backend<br/>
 - 🤖 Mastering deep learning and machine learning to create intelligent detection and generation models<br/>
 - 🌱 Learning new technologies and frameworks to stay up-to-date with the latest trends in the industry<br/>
 - 🔒 Learning Web3 DeFi, NFT, and blockchain technologies to build decentralized applications<br/>
-</div> -->
+</div>
+
+<br/>
+
+<div align="center" style="border-radius: 10px; overflow: hidden;">
+    <a href="https://github.com/josephchay/resume-editor/blob/2026/resume.pdf" download>
+        <img src="assets/marketing.png" alt="JOSEPH">
+    </a>
+</div>
 
 ---
 
