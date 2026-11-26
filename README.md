@@ -1,4 +1,4 @@
-<div align="center" style="border-radius: 10px; overflow: hidden;">
+<div align="center">
   <img src="https://github.com/josephchay/josephchay/assets/136827046/0f2b5989-fd0d-4991-a8f5-57d2f24e31f9" alt="JOSEPH">
 </div>
 
@@ -12,9 +12,9 @@
 
 <br/>
 
-<div align="center" style="border-radius: 10px; overflow: hidden;">
+<div align="center">
     <a href="https://github.com/josephchay/resume-editor/blob/2026/resume.pdf" download>
-        <img src="assets/marketing.png" alt="JOSEPH">
+        <img src="assets/marketing.png" alt="RESUME" style="border-radius: 10px;">
     </a>
 </div>
 
