@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/josephchay/josephchay/assets/136827046/0f2b5989-fd0d-4991-a8f5-57d2f24e31f9" alt="JOSEPH">
+  <img src="assets/marketing.png" alt="JOSEPH">
 </div>
 
 <h1 align="center">Hey 👋, Who am I?</h1>
@@ -14,7 +14,7 @@
 
 <div align="center">
     <a href="https://github.com/josephchay/resume-editor/blob/2026/resume.pdf" download>
-        <img src="assets/marketing.png" alt="RESUME">
+        <img src="https://github.com/josephchay/josephchay/assets/136827046/0f2b5989-fd0d-4991-a8f5-57d2f24e31f9" alt="RESUME">
     </a>
 </div>
 
